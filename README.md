@@ -1,1 +1,1 @@
-# Simple-Learn
+# Smart-Learn
